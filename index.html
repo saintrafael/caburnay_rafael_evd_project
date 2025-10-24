@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rafael Caburnay | Web Developer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", "Poppins", sans-serif;
+      background-color: #f5f6f7;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    /* ===== HEADER ===== */
+    .profile-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: white;
+      padding: 40px 20px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .profile-header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #00bcd4;
+      margin-bottom: 20px;
+    }
+
+    .profile-header h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    .profile-header p {
+      color: #666;
+    }
+
+    .profile-header .tagline {
+      font-weight: 500;
+      margin: 6px 0 15px;
+    }
+
+    .header-buttons {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 10px;
+    }
+
+    .btn {
+      background: #111;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #00bcd4;
+    }
+
+    /* ===== SECTION ===== */
+    section {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      margin-top: 25px;
+    }
+
+    section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #00bcd4;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* ===== ABOUT ===== */
+    .about p {
+      color: #444;
+      margin-bottom: 15px;
+    }
+
+    /* ===== TECH STACK ===== */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: #e9f8fa;
+      color: #007a8c;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    /* ===== EXPERIENCE ===== */
+    .experience-item {
+      margin-bottom: 15px;
+    }
+
+    .experience-item h4 {
+      margin-bottom: 5px;
+      font-size: 1.05rem;
+    }
+
+    .experience-item span {
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    /* ===== PROJECTS ===== */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #f9fafb;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: left;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card h4 {
+      margin-bottom: 8px;
+      color: #111;
+    }
+
+    .project-card a {
+      color: #00bcd4;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact p {
+      margin: 8px 0;
+    }
+
+    .contact a {
+      color: #00bcd4;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #160b0b;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .profile-header img {
+        width: 100px;
+        height: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- ===== HEADER ===== -->
+    <div class="profile-header">
+      <img src="image.png" alt="Your Photo">
+      <h1>Rafael Caburnay</h1>
+      <p class="tagline">Web Developer | PHP • HTML • CSS • JavaScript</p>
+      <p>📍 Cebu City, Philippines</p>
+
+      <div class="header-buttons">
+        <a href="mailto:youremail@example.com" class="btn">Send Email</a>
+        <a href="https://github.com/yourusername" class="btn" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/yourusername" class="btn" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about">
+      <h2>About</h2>
+      <p>
+        I'm a full-stack web developer specializing in building solutions using PHP, HTML, CSS, and JavaScript.
+        I create clean, responsive, and efficient web applications that help businesses grow online.
+      </p>
+      <p>
+        I enjoy working on both front-end and back-end projects, with a strong focus on simplicity, performance, and usability.
+      </p>
+    </section>
+
+    <!-- ===== TECH STACK ===== -->
+    <section>
+      <h2>Tech Stack</h2>
+      <div class="tags">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">PHP</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">Bootstrap</span>
+        <span class="tag">Responsive Design</span>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section>
+      <h2>Experience</h2>
+      <div class="experience-item">
+        <h4>Freelance Web Developer</h4>
+        <span>2022 - Present</span>
+        <p>Developing and maintaining responsive websites and web applications for clients using PHP, HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="experience-item">
+        <h4>Junior Developer Intern</h4>
+        <span>2021</span>
+        <p>Assisted in building internal tools and APIs for a local company using PHP and MySQL.</p>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section>
+      <h2>Recent Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h4>Portfolio Website</h4>
+          <p>A modern, responsive portfolio built with HTML, CSS, and JavaScript.</p>
+          <a href="#">View Live →</a>
+        </div>
+        <div class="project-card">
+          <h4>Blog CMS</h4>
+          <p>A simple content management system made with PHP and MySQL.</p>
+          <a href="#">View on GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact">
+      <h2>Contact</h2>
+      <p>📧 Email: <a href="mailto:rafaelcaburnay234@gmail.com">rafaelcaburnay234@gmail.com</a></p>
+      <p>🔗 GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/rafaelbooc26</a></p>
+      <p>💼 LinkedIn: <a href="https://linkedin.com/in/rafael_booc_caburnay" target="_blank">linkedin.com/in/rafael_booc_caburnay</a></p>
+    </section>
+
+    <footer>
+      © 2025 Rafael Caburnay | Web Developer
+    </footer>
+  </div>
+
+</body>
+</html>
